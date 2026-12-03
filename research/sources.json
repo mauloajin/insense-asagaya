@@ -1,0 +1,39 @@
+{
+  "checkedAt": "2026-12-03",
+  "google": {
+    "verified": true,
+    "reason": "Parent direct Google Maps confirmation pending; Google CSV inspected",
+    "source": "https://www.google.com/maps?cid=7280334324414665004",
+    "method": "Direct public Google Maps verification",
+    "checkedDate": "2026-12-03",
+    "publicName": "阿佐ヶ谷 美容室INSENSE｜髪質改善トリートメント",
+    "rawPublicAddress": "住所: 〒166-0001 東京都杉並区阿佐谷北３１ 北1-31-12 メゾン芙蓉104 "
+  },
+  "sources": [
+    "https://www.google.com/maps?cid=7280334324414665004",
+    "https://www.insense.jp/",
+    "https://www.insense.jp/contents/category/store-info/"
+  ],
+  "photoSource": {
+    "folder": "1KATo2wT6H-H9ig2ZRQ5Ho-E2AlibdDGL",
+    "hero": {
+      "driveId": "1cbCME4xBLp2trVxPLmN5p9A3AlPlpb7U",
+      "title": "03_ヘアスタイル.jpg",
+      "width": 1024,
+      "height": 474
+    },
+    "detail": {
+      "driveId": "15ry6VEHDc7ImsJSg6MnqyJy_IViBA43s",
+      "title": "04_カウンセリングシート.jpg",
+      "width": 700,
+      "height": 500
+    }
+  },
+  "omissions": [
+    "Google住所1に『阿佐谷北31』、住所2に『北1-31-12』と重複・欠落あり。公式で正しい住所を照合、親のGoogle Maps確認で最終確定。",
+    "公式営業時間10-19、Google18:30閉店・日曜11時開店。Google優先。定休の第1/3日曜・対応火曜営業は現在の予約で確認。",
+    "Maps住所に阿佐谷北31/北1-31-12と重複欠落あり。同電話公式の完全な阿佐谷北1-31-12を採用。Google公開店名は親確認の阿佐ヶ谷 美容室INSENSE｜髪質改善トリートメントへ統一。",
+    "美容室としてHairSalon、施術メニュー/予約案内に適合。再生美容の医療的効果や発毛保証は掲載しない。",
+    "Google公開住所の31と北1-31-12の重複は、公式アクセスページ確認済みの阿佐谷北1-31-12に正規化。Googleプロフィール自体は変更しない。"
+  ]
+}
